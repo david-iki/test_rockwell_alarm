@@ -1,0 +1,19 @@
+Name: 'Program:Cyclic_fuction'
+Type: FolderType
+Children:
+- Name: RECpulse
+  Type: RAEtherNetIPTag
+  DataType: Int32
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:Cyclic_fuction.RECpulse"
+- Name: REPORT_Pulse_L1
+  Type: RAEtherNetIPTag
+  DataType: Int32
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:Cyclic_fuction.REPORT_Pulse_L1"

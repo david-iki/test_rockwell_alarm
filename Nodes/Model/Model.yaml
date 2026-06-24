@@ -1,0 +1,18 @@
+Name: Model
+Type: ModelCategoryFolder
+Children:
+- Name: Variable1
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Children:
+  - Name: AuditSigning Signature
+    Type: AuditInfo
+    Children:
+    - Name: Users
+      Type: BaseObjectType
+    - Name: Groups
+      Type: BaseObjectType
+- Name: Variable2
+  Type: BaseDataVariableType
+  DataType: Boolean
+- File: AuditVar/AuditVar.yaml

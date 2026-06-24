@@ -1,0 +1,7 @@
+Name: Tags
+Type: FolderType
+Children:
+- File: Controller_Tags/Controller_Tags.yaml
+- File: Program_Clock/Program_Clock.yaml
+- File: Program_Cyclic_fuction/Program_Cyclic_fuction.yaml
+- File: Program_SignalsExchange/Program_SignalsExchange.yaml

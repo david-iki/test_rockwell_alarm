@@ -1,0 +1,195 @@
+Name: Alarms
+Id: g=3293e7cd8de0bb06cc725e017a984470
+Type: AlarmsCategoryFolder
+Children:
+- Name: DigitalAlarm1
+  Id: g=d20d324da9c4441eb85a9223776a1f74
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=eb739002c72ea3e00b67aaa0a8a7f7cd
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=eb559ccc72a0f2154e6cf79255b53cce
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=9daaccc9691640a6a69acb71378c7a97
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../Model/Variable1"
+      Children:
+      - Name: Mode
+        Id: g=6fabfe15ab5d333ec823f643fb2f377b
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=de11391ab8e3745b48d58dab8e553c73
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=10;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=10;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=10;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=10;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=10;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=10;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=10;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=10;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=10;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=10;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=10;i=154
+    Direction: Forward
+  - Name: Severity
+    Id: g=9c3f0a92edb55b1000652c91177af17e
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 1
+  - Name: Message
+    Id: g=ff2afffbbfb555e62e6fc43035e3da48
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"messaggio0"}
+  - Name: MaxTimeShelved
+    Id: g=497574de88936be33a1d480682bd7556
+    Type: BaseDataVariableType
+    DataType: Duration
+  - Name: PresetTimeShelved
+    Id: g=6f72090bee7212a96fb18e6972aacb85
+    Type: BaseDataVariableType
+    DataType: Duration
+  - Name: LatchingEnabled
+    Id: g=7dc50b33d27ce20d70ec71d40486ba33
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: AutoAcknowledge
+    Id: g=1c7a14d73183bf04e4882cb69b27af2b
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: true
+  - Name: AutoConfirm
+    Id: g=0984a97ad7655554867ae42be9fb690d
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: true
+- Name: DigitalAlarm2
+  Id: g=70bb1a7597724d19877077527f3af55f
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=6ae5bd313dfdeb3f27d3f3f385a10f82
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=b01772cf49f405b3b52b158b8d49ace7
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=a56084dbfb894603b3a29cf5180560b0
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../Model/Variable2"
+      Children:
+      - Name: Mode
+        Id: g=b0c1b1645ac19334eb70c85d1813e90d
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=0f8ac04c9f3a7c352b158f82fc0511d8
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=10;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=10;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=10;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=10;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=10;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=10;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=10;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=10;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=10;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=10;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=10;i=154
+    Direction: Forward
+  - Name: Severity
+    Id: g=c4a98b410d376b576824d93e4dcac84f
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 2
+  - Name: Message
+    Id: g=e87a54bfef58ab6757eb251b795f0a6a
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"messaggio0"}
+  - Name: MaxTimeShelved
+    Id: g=906a644277ec7b5a5f182bd1d7252913
+    Type: BaseDataVariableType
+    DataType: Duration
+  - Name: PresetTimeShelved
+    Id: g=f471906b059b754a01fe913da665b83b
+    Type: BaseDataVariableType
+    DataType: Duration
+  - Name: LatchingEnabled
+    Id: g=149056839b4e6a9e2f385ca6870680ba
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: true
+  - Name: AutoAcknowledge
+    Id: g=9a12e18abe67ba4e38abe6fe223c3767
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: true
+  - Name: AutoConfirm
+    Id: g=cb8bdfb1cabbd86ec74e7f5c206731c4
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: true

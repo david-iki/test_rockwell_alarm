@@ -1,0 +1,27 @@
+Name: AuditVar
+Type: FolderType
+Children:
+- Name: Var0
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Var2
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Var3
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Var4
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Var5
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Var6
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Var7
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Var8
+  Type: BaseDataVariableType
+  DataType: Int32

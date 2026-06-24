@@ -1,0 +1,5584 @@
+Name: DataTypes
+Type: FolderType
+Children:
+- Class: DataType
+  Name: OBJ_Motor_Type_100
+  Id: g=8b70480633649ffa0c9411d911b326a7
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "OBJ_Motor_Type_100",
+    "DataType": {
+     "IdType": 2,
+     "Id": "8b70480633649ffa0c9411d911b326a7",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "if_Request_SPD",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "ix_Enable",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ix_Reset",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ix_CMD_QuickStop",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ix_CMD",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ix_CMD_Bk",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ix_CMD_Man",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ix_CMD_BK_Man",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ix_Enable_CMD",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ix_Enable_CMD_Bk",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ix_Thermal",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ix_Emergency_OK",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ix_PB_Up",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ix_PB_Down",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "if_Time_Since_Last_Sampling",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "ox_CMD",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ox_CMD_BK",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ox_Alarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ox_Warning",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "of_Fbk_SPD",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "of_Fbk_SPD_Rpm",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "of_Last_Sampling",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "of_Fbk_I",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "of_Fbk_Nm",
+      "DataType": {
+       "Id": 10
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"OBJ_Motor_Type_100"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: Step
+  Id: g=8e66563a0463fc36889206c7f5a9312c
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "Step",
+    "DataType": {
+     "IdType": 2,
+     "Id": "8e66563a0463fc36889206c7f5a9312c",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "Phase",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Duration",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Temperature",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Final_Temp",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Flow",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Concentration",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "ChangeProductDelay",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Level_S1",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Level_S2",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Level_S3",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "TimeOut",
+      "DataType": {
+       "Id": 6
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"Step"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: 'AB:1734_IE8:C:0'
+  Id: g=3ed82db1fba723fe983b3a37a30f22b0
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "AB:1734_IE8:C:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "3ed82db1fba723fe983b3a37a30f22b0",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "Ch0LowEngineering",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch0HighEngineering",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch0DigitalFilter",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch0LAlarmLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch0HAlarmLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch0LLAlarmLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch0HHAlarmLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch0RangeType",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch0LimitAlarmLatch",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch0AlarmDisable",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch1LowEngineering",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch1HighEngineering",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch1DigitalFilter",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch1LAlarmLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch1HAlarmLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch1LLAlarmLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch1HHAlarmLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch1RangeType",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch1LimitAlarmLatch",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch1AlarmDisable",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch2LowEngineering",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch2HighEngineering",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch2DigitalFilter",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch2LAlarmLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch2HAlarmLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch2LLAlarmLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch2HHAlarmLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch2RangeType",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch2LimitAlarmLatch",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch2AlarmDisable",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch3LowEngineering",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch3HighEngineering",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch3DigitalFilter",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch3LAlarmLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch3HAlarmLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch3LLAlarmLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch3HHAlarmLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch3RangeType",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch3LimitAlarmLatch",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch3AlarmDisable",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch4LowEngineering",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch4HighEngineering",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch4DigitalFilter",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch4LAlarmLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch4HAlarmLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch4LLAlarmLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch4HHAlarmLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch4RangeType",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch4LimitAlarmLatch",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch4AlarmDisable",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch5LowEngineering",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch5HighEngineering",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch5DigitalFilter",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch5LAlarmLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch5HAlarmLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch5LLAlarmLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch5HHAlarmLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch5RangeType",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch5LimitAlarmLatch",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch5AlarmDisable",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch6LowEngineering",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch6HighEngineering",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch6DigitalFilter",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch6LAlarmLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch6HAlarmLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch6LLAlarmLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch6HHAlarmLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch6RangeType",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch6LimitAlarmLatch",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch6AlarmDisable",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch7LowEngineering",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch7HighEngineering",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch7DigitalFilter",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch7LAlarmLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch7HAlarmLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch7LLAlarmLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch7HHAlarmLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch7RangeType",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch7LimitAlarmLatch",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch7AlarmDisable",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "NotchFilter",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "RealTimeSample",
+      "DataType": {
+       "Id": 4
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"AB:1734_IE8:C:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: OBJ_Motor_PowerFlex525_V100
+  Id: g=929ede493704f0943dbd8eaa5f2e3a23
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "OBJ_Motor_PowerFlex525_V100",
+    "DataType": {
+     "IdType": 2,
+     "Id": "929ede493704f0943dbd8eaa5f2e3a23",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "EnableIn",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "EnableOut",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "n_PoliMotor",
+      "DataType": {
+       "Id": 6
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"OBJ_Motor_PowerFlex525_V100"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: OBJ_Valve_Icon
+  Id: g=e9c5f7500d4058ac1af0a4d2905fc2ee
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "OBJ_Valve_Icon",
+    "DataType": {
+     "IdType": 2,
+     "Id": "e9c5f7500d4058ac1af0a4d2905fc2ee",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "EnableIn",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "EnableOut",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Valve_Commands",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Valve_PLC",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Valve_Status",
+      "DataType": {
+       "Id": 6
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"OBJ_Valve_Icon"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: 'AB:1734_27SLOT:I:0'
+  Id: g=c24c1217b77d71ac3b5b7d7028660871
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "AB:1734_27SLOT:I:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "c24c1217b77d71ac3b5b7d7028660871",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "SlotStatusBits0_31",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "SlotStatusBits32_63",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Data",
+      "DataType": {
+       "Id": 2
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [27]
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"AB:1734_27SLOT:I:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: Sys_OBJ_HMI_Mngr
+  Id: g=30e0aca6ad21979b2870bde6ee7cbe70
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "Sys_OBJ_HMI_Mngr",
+    "DataType": {
+     "IdType": 2,
+     "Id": "30e0aca6ad21979b2870bde6ee7cbe70",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "i_Actual_User_Level",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "x_Level_Admin",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Level_Mantenance",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Level_Super_User",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_ONS_Page_is_Change",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_PB_Virtual_Reset",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "i_CNT_Frame",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "i_Label_Definition",
+      "DataType": {
+       "Id": 4
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"Sys_OBJ_HMI_Mngr"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: ScaleUD
+  Id: g=30fd678b014c35a4d7021fe1e00b1617
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "ScaleUD",
+    "DataType": {
+     "IdType": 2,
+     "Id": "30fd678b014c35a4d7021fe1e00b1617",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "Input",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "InputMin",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "InputMax",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "OutputMin",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "OutputMax",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "OutputReal",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Output",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Limit",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"ScaleUD"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: 'AB:1734_IE8:I:0'
+  Id: g=4b9437ac680a24f05d082c283f37e46b
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "AB:1734_IE8:I:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "4b9437ac680a24f05d082c283f37e46b",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "Fault",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Ch0Data",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch1Data",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch2Data",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch3Data",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch4Data",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch5Data",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch6Data",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch7Data",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch0Status",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch0Fault",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch0Calibration",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch0LAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch0HAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch0LLAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch0HHAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch0Underrange",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch0Overrange",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch1Status",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch1Fault",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch1Calibration",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch1LAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch1HAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch1LLAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch1HHAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch1Underrange",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch1Overrange",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch2Status",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch2Fault",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch2Calibration",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch2LAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch2HAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch2LLAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch2HHAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch2Underrange",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch2Overrange",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch3Status",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch3Fault",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch3Calibration",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch3LAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch3HAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch3LLAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch3HHAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch3Underrange",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch3Overrange",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch4Status",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch4Fault",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch4Calibration",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch4LAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch4HAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch4LLAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch4HHAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch4Underrange",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch4Overrange",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch5Status",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch5Fault",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch5Calibration",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch5LAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch5HAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch5LLAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch5HHAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch5Underrange",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch5Overrange",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch6Status",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch6Fault",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch6Calibration",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch6LAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch6HAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch6LLAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch6HHAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch6Underrange",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch6Overrange",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch7Status",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch7Fault",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch7Calibration",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch7LAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch7HAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch7LLAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch7HHAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch7Underrange",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch7Overrange",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"AB:1734_IE8:I:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: CT
+  Id: g=c5063c4883df13486bbaae6788d50996
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "CT",
+    "DataType": {
+     "IdType": 2,
+     "Id": "c5063c4883df13486bbaae6788d50996",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "lr_Mem",
+      "DataType": {
+       "Id": 11
+      }
+     },{
+      "Name": "lr_CycleTime_s",
+      "DataType": {
+       "Id": 11
+      }
+     },{
+      "Name": "r_CycleTime_s",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "lr_CycleTime_ms",
+      "DataType": {
+       "Id": 11
+      }
+     },{
+      "Name": "r_CycleTime_ms",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "lr_ScanMax",
+      "DataType": {
+       "Id": 11
+      }
+     },{
+      "Name": "lr_ScanMIN",
+      "DataType": {
+       "Id": 11
+      }
+     },{
+      "Name": "x_Reset",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"CT"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: DB_MacXX300_SignalExchange_410
+  Id: g=6f0cf1fbf6829709a4a8d05bf93533f5
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "DB_MacXX300_SignalExchange_410",
+    "DataType": {
+     "IdType": 2,
+     "Id": "6f0cf1fbf6829709a4a8d05bf93533f5",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "Selection",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "HmiForce",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Status_OUT",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Command",
+      "DataType": {
+       "Id": 10
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"DB_MacXX300_SignalExchange_410"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: DB_MacXX300_SignalExchange
+  Id: g=a9577b300094f40eb5c98648b2416707
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "DB_MacXX300_SignalExchange",
+    "DataType": {
+     "IdType": 2,
+     "Id": "a9577b300094f40eb5c98648b2416707",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "WatchDog_IN",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "WatchDog_OUT",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "i_OffsetWD",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "i_InWD",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "T_On_Alrm",
+      "DataType": {
+       "IdType": 2,
+       "Id": "54f193ad74840b6d842e8c7379a0693a",
+       "Namespace": 7
+      }
+     },{
+      "Name": "Out_Alrm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_IN",
+      "DataType": {
+       "IdType": 2,
+       "Id": "85c41af9bb7220929ae07da5bbb797d3",
+       "Namespace": 7
+      }
+     },{
+      "Name": "x_OUT",
+      "DataType": {
+       "IdType": 2,
+       "Id": "857ed5a77f2d922171679346f0716e21",
+       "Namespace": 7
+      }
+     },{
+      "Name": "Analog_IN",
+      "DataType": {
+       "IdType": 2,
+       "Id": "e5caa242aaeb6498d82948914fa76a20",
+       "Namespace": 7
+      }
+     },{
+      "Name": "Analog_OUT",
+      "DataType": {
+       "IdType": 2,
+       "Id": "b313a884128be38d708adb22e55c3d58",
+       "Namespace": 7
+      }
+     },{
+      "Name": "Show_Fileds_IN",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Show_Fileds_OUT",
+      "DataType": {
+       "Id": 6
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"DB_MacXX300_SignalExchange"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: DB_MacXX300_SignalExchange_200
+  Id: g=857ed5a77f2d922171679346f0716e21
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "DB_MacXX300_SignalExchange_200",
+    "DataType": {
+     "IdType": 2,
+     "Id": "857ed5a77f2d922171679346f0716e21",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "C01",
+      "DataType": {
+       "IdType": 2,
+       "Id": "f6dcc6fb713bd8c3a140406c74836b19",
+       "Namespace": 7
+      }
+     },{
+      "Name": "C02",
+      "DataType": {
+       "IdType": 2,
+       "Id": "f6dcc6fb713bd8c3a140406c74836b19",
+       "Namespace": 7
+      }
+     },{
+      "Name": "C03",
+      "DataType": {
+       "IdType": 2,
+       "Id": "f6dcc6fb713bd8c3a140406c74836b19",
+       "Namespace": 7
+      }
+     },{
+      "Name": "C04",
+      "DataType": {
+       "IdType": 2,
+       "Id": "f6dcc6fb713bd8c3a140406c74836b19",
+       "Namespace": 7
+      }
+     },{
+      "Name": "C05",
+      "DataType": {
+       "IdType": 2,
+       "Id": "f6dcc6fb713bd8c3a140406c74836b19",
+       "Namespace": 7
+      }
+     },{
+      "Name": "C06",
+      "DataType": {
+       "IdType": 2,
+       "Id": "f6dcc6fb713bd8c3a140406c74836b19",
+       "Namespace": 7
+      }
+     },{
+      "Name": "C07",
+      "DataType": {
+       "IdType": 2,
+       "Id": "f6dcc6fb713bd8c3a140406c74836b19",
+       "Namespace": 7
+      }
+     },{
+      "Name": "C08",
+      "DataType": {
+       "IdType": 2,
+       "Id": "f6dcc6fb713bd8c3a140406c74836b19",
+       "Namespace": 7
+      }
+     },{
+      "Name": "C09",
+      "DataType": {
+       "IdType": 2,
+       "Id": "f6dcc6fb713bd8c3a140406c74836b19",
+       "Namespace": 7
+      }
+     },{
+      "Name": "C10",
+      "DataType": {
+       "IdType": 2,
+       "Id": "f6dcc6fb713bd8c3a140406c74836b19",
+       "Namespace": 7
+      }
+     },{
+      "Name": "C11",
+      "DataType": {
+       "IdType": 2,
+       "Id": "f6dcc6fb713bd8c3a140406c74836b19",
+       "Namespace": 7
+      }
+     },{
+      "Name": "C12",
+      "DataType": {
+       "IdType": 2,
+       "Id": "f6dcc6fb713bd8c3a140406c74836b19",
+       "Namespace": 7
+      }
+     },{
+      "Name": "C13",
+      "DataType": {
+       "IdType": 2,
+       "Id": "f6dcc6fb713bd8c3a140406c74836b19",
+       "Namespace": 7
+      }
+     },{
+      "Name": "C14",
+      "DataType": {
+       "IdType": 2,
+       "Id": "f6dcc6fb713bd8c3a140406c74836b19",
+       "Namespace": 7
+      }
+     },{
+      "Name": "C15",
+      "DataType": {
+       "IdType": 2,
+       "Id": "f6dcc6fb713bd8c3a140406c74836b19",
+       "Namespace": 7
+      }
+     },{
+      "Name": "C16",
+      "DataType": {
+       "IdType": 2,
+       "Id": "f6dcc6fb713bd8c3a140406c74836b19",
+       "Namespace": 7
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"DB_MacXX300_SignalExchange_200"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: DB_MacXX300_SignalExchange_300
+  Id: g=e5caa242aaeb6498d82948914fa76a20
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "DB_MacXX300_SignalExchange_300",
+    "DataType": {
+     "IdType": 2,
+     "Id": "e5caa242aaeb6498d82948914fa76a20",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "AI01",
+      "DataType": {
+       "IdType": 2,
+       "Id": "647b4fd1a819ebb6521e2fd914d9885a",
+       "Namespace": 7
+      }
+     },{
+      "Name": "AI02",
+      "DataType": {
+       "IdType": 2,
+       "Id": "647b4fd1a819ebb6521e2fd914d9885a",
+       "Namespace": 7
+      }
+     },{
+      "Name": "AI03",
+      "DataType": {
+       "IdType": 2,
+       "Id": "647b4fd1a819ebb6521e2fd914d9885a",
+       "Namespace": 7
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"DB_MacXX300_SignalExchange_300"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: DB_MacXX300_SignalExchange_310
+  Id: g=647b4fd1a819ebb6521e2fd914d9885a
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "DB_MacXX300_SignalExchange_310",
+    "DataType": {
+     "IdType": 2,
+     "Id": "647b4fd1a819ebb6521e2fd914d9885a",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "Selection",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "HmiForce",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Ext_Status",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Command",
+      "DataType": {
+       "Id": 10
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"DB_MacXX300_SignalExchange_310"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: Scheduler
+  Id: g=c9d2d28263706665c7dab8eeec845834
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "Scheduler",
+    "DataType": {
+     "IdType": 2,
+     "Id": "c9d2d28263706665c7dab8eeec845834",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "Phase",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "NewPhase",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "CMD",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Stat",
+      "DataType": {
+       "Id": 6
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"Scheduler"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: SYS
+  Id: g=a3374d036d2e7b11ca760633a571fed7
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "SYS",
+    "DataType": {
+     "IdType": 2,
+     "Id": "a3374d036d2e7b11ca760633a571fed7",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "Clock_FP",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Clock_P",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Aux_Clock",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "st_CycleTime",
+      "DataType": {
+       "IdType": 2,
+       "Id": "c5063c4883df13486bbaae6788d50996",
+       "Namespace": 7
+      }
+     },{
+      "Name": "T_Autoreset_Test",
+      "DataType": {
+       "Id": 290
+      }
+     },{
+      "Name": "Clock_Blink",
+      "DataType": {
+       "IdType": 2,
+       "Id": "fee3520c87a462cb8633546d20a0ab94",
+       "Namespace": 7
+      }
+     },{
+      "Name": "COLLAUDO",
+      "DataType": {
+       "IdType": 2,
+       "Id": "4e35ed534926e138ffb1e16c3b31c1d2",
+       "Namespace": 7
+      }
+     },{
+      "Name": "ON",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OFF",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Simulation",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "xTO_DO",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "rTO_DO",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "iTO_DO",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "T_Clock_0_1S",
+      "DataType": {
+       "IdType": 2,
+       "Id": "54f193ad74840b6d842e8c7379a0693a",
+       "Namespace": 7
+      }
+     },{
+      "Name": "T_Clock_0_2S",
+      "DataType": {
+       "IdType": 2,
+       "Id": "54f193ad74840b6d842e8c7379a0693a",
+       "Namespace": 7
+      }
+     },{
+      "Name": "T_Clock_0_4S",
+      "DataType": {
+       "IdType": 2,
+       "Id": "54f193ad74840b6d842e8c7379a0693a",
+       "Namespace": 7
+      }
+     },{
+      "Name": "T_Clock_0_5S",
+      "DataType": {
+       "IdType": 2,
+       "Id": "54f193ad74840b6d842e8c7379a0693a",
+       "Namespace": 7
+      }
+     },{
+      "Name": "T_Clock_0_8S",
+      "DataType": {
+       "IdType": 2,
+       "Id": "54f193ad74840b6d842e8c7379a0693a",
+       "Namespace": 7
+      }
+     },{
+      "Name": "T_Clock_1S",
+      "DataType": {
+       "IdType": 2,
+       "Id": "54f193ad74840b6d842e8c7379a0693a",
+       "Namespace": 7
+      }
+     },{
+      "Name": "T_Clock_1_61S",
+      "DataType": {
+       "IdType": 2,
+       "Id": "54f193ad74840b6d842e8c7379a0693a",
+       "Namespace": 7
+      }
+     },{
+      "Name": "T_Clock_2S",
+      "DataType": {
+       "IdType": 2,
+       "Id": "54f193ad74840b6d842e8c7379a0693a",
+       "Namespace": 7
+      }
+     },{
+      "Name": "T_Clock_1M",
+      "DataType": {
+       "IdType": 2,
+       "Id": "54f193ad74840b6d842e8c7379a0693a",
+       "Namespace": 7
+      }
+     },{
+      "Name": "ons",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Clock_imp",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Sistemare_Logica",
+      "DataType": {
+       "Id": 6
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"SYS"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: 'AB:1734_DO8_NoDiag:C:0'
+  Id: g=fe0bae71f44f5f779119dfa914b05fb7
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "AB:1734_DO8_NoDiag:C:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "fe0bae71f44f5f779119dfa914b05fb7",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "FaultMode",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Pt0FaultMode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt1FaultMode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt2FaultMode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt3FaultMode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt4FaultMode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt5FaultMode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt6FaultMode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt7FaultMode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "FaultValue",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Pt0FaultValue",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt1FaultValue",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt2FaultValue",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt3FaultValue",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt4FaultValue",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt5FaultValue",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt6FaultValue",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt7FaultValue",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ProgMode",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Pt0ProgMode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt1ProgMode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt2ProgMode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt3ProgMode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt4ProgMode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt5ProgMode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt6ProgMode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt7ProgMode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ProgValue",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Pt0ProgValue",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt1ProgValue",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt2ProgValue",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt3ProgValue",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt4ProgValue",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt5ProgValue",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt6ProgValue",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt7ProgValue",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"AB:1734_DO8_NoDiag:C:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: OBJ_Zone_Status_Type
+  Id: g=54b04c9d41eead96470363b26a2ebd3f
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "OBJ_Zone_Status_Type",
+    "DataType": {
+     "IdType": 2,
+     "Id": "54b04c9d41eead96470363b26a2ebd3f",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "i_Zone_Nr",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "s_Format_Name",
+      "DataType": {
+       "Id": 12
+      }
+     },{
+      "Name": "i_Status",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "x_Automatic",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Manual",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Cycle_Active",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_CMD_JOG",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_CMD_Save",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_CMD_Clone",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_RCP_Modified",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Reset",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "i_RCP_on_Work",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "i_Seq_Start",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "i_Clone_Source",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "i_Clone_Destination",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "x_Stanby_for_inactivity",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Stanby_for_inactivity_ON",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"OBJ_Zone_Status_Type"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: DB_MacXX300_SignalExchange_110
+  Id: g=00076a91de26fc404722143858fdd25f
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "DB_MacXX300_SignalExchange_110",
+    "DataType": {
+     "IdType": 2,
+     "Id": "00076a91de26fc404722143858fdd25f",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "Selection",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ext_Status",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Command",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"DB_MacXX300_SignalExchange_110"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: OBJ_Motor_Type_200
+  Id: g=a4acbf13e149b973a1e900414fbda717
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "OBJ_Motor_Type_200",
+    "DataType": {
+     "IdType": 2,
+     "Id": "a4acbf13e149b973a1e900414fbda717",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "x_Simulation",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Conf_Req",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "d_Conf_Vis",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "i_Speed_Vis",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "i_Nr_HMI_Vis",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "x_PB_inc",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_PB_dec",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "i_Req_Status",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "i_Real_Status",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "f_Actual_SPD",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Actual_I",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Actual_Nm",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Man_Value",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Sim_Value",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Max_Permitted_Value_I",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Max_Permitted_Value_Nm",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "t_T_Start",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "t_T_Stop",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "t_T_Start_BK",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "t_T_Stop_BK",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "t_Time_I_Max_Value_Reteined",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "t_Time_Nm_Max_Value_Reteined",
+      "DataType": {
+       "Id": 6
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"OBJ_Motor_Type_200"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: OBJ_Motor_Type_510
+  Id: g=855ad551657eafd096d312037bc48893
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "OBJ_Motor_Type_510",
+    "DataType": {
+     "IdType": 2,
+     "Id": "855ad551657eafd096d312037bc48893",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "Speed",
+      "DataType": {
+       "IdType": 2,
+       "Id": "befeb767faed29e69c20f455247e6ef9",
+       "Namespace": 7
+      }
+     },{
+      "Name": "Condition",
+      "DataType": {
+       "IdType": 2,
+       "Id": "bb65867526428cfacee952795dc3a407",
+       "Namespace": 7
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"OBJ_Motor_Type_510"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: Valve_man
+  Id: g=8f259ed9a4c4f39382709cf1fc285bd4
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "Valve_man",
+    "DataType": {
+     "IdType": 2,
+     "Id": "8f259ed9a4c4f39382709cf1fc285bd4",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "Sel",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Status",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Plc",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Vis",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Ena",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Time_01",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Time_02",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Time_03",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Man_Opening",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "TXT_id",
+      "DataType": {
+       "Id": 6
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"Valve_man"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: 'AB:PowerFlex525V_E_5483BAFD:O:0'
+  Id: g=dd6eda873a36750996e6ce862bc39c68
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "AB:PowerFlex525V_E_5483BAFD:O:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "dd6eda873a36750996e6ce862bc39c68",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "LogicCommand",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Stop",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Start",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Jog",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ClearFaults",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Forward",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Reverse",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ForceKeypadCtrl",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "MOPIncrement",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "AccelRate1",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "AccelRate2",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "DecelRate1",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "DecelRate2",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "FreqSel01",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "FreqSel02",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "FreqSel03",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "MOPDecrement",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "FreqCommand",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "AccelTime1",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "DecelTime1",
+      "DataType": {
+       "Id": 4
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"AB:PowerFlex525V_E_5483BAFD:O:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: OBJ_Motor_Type_520
+  Id: g=bb65867526428cfacee952795dc3a407
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "OBJ_Motor_Type_520",
+    "DataType": {
+     "IdType": 2,
+     "Id": "bb65867526428cfacee952795dc3a407",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "x_Perc_01",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Perc_02",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Perc_03",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Perc_04",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Fix_01",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Fix_02",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Fix_03",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Fix_04",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "i_Status",
+      "DataType": {
+       "Id": 4
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"OBJ_Motor_Type_520"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: Motor_man
+  Id: g=272e34390d6482300940d51a15337139
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "Motor_man",
+    "DataType": {
+     "IdType": 2,
+     "Id": "272e34390d6482300940d51a15337139",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "Sel",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Status",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Plc",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Vis",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Ena",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "ACT_Speed",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "MAN_Speed",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "TXT_id",
+      "DataType": {
+       "Id": 6
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"Motor_man"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: OBJ_Motor_Speed_Data
+  Id: g=befeb767faed29e69c20f455247e6ef9
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "OBJ_Motor_Speed_Data",
+    "DataType": {
+     "IdType": 2,
+     "Id": "befeb767faed29e69c20f455247e6ef9",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "f_Speed_01_Perc",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Speed_02_Perc",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Speed_03_Perc",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Speed_04_Perc",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Speed_01_Fix",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Speed_02_Fix",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Speed_03_Fix",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Speed_04_Fix",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "tstart",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "tstop",
+      "DataType": {
+       "Id": 6
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"OBJ_Motor_Speed_Data"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: 'AB:1734_DI8:C:0'
+  Id: g=0349804592d600dfc1a8ac037b1276fc
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "AB:1734_DI8:C:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "0349804592d600dfc1a8ac037b1276fc",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "Pt0FilterOffOn",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Pt0FilterOnOff",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Pt1FilterOffOn",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Pt1FilterOnOff",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Pt2FilterOffOn",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Pt2FilterOnOff",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Pt3FilterOffOn",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Pt3FilterOnOff",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Pt4FilterOffOn",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Pt4FilterOnOff",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Pt5FilterOffOn",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Pt5FilterOnOff",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Pt6FilterOffOn",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Pt6FilterOnOff",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Pt7FilterOffOn",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Pt7FilterOnOff",
+      "DataType": {
+       "Id": 4
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"AB:1734_DI8:C:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: SCP
+  Id: g=d959747d04f8c559d9f22112ca4e12a2
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "SCP",
+    "DataType": {
+     "IdType": 2,
+     "Id": "d959747d04f8c559d9f22112ca4e12a2",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "EnableIn",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "EnableOut",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Input",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Input_Min",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Input_Max",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Scaled_Min",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Scaled_Max",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Output",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Simulation",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Sim_Value",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Rate",
+      "DataType": {
+       "Id": 10
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"SCP"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: Blink
+  Id: g=fee3520c87a462cb8633546d20a0ab94
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "Blink",
+    "DataType": {
+     "IdType": 2,
+     "Id": "fee3520c87a462cb8633546d20a0ab94",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "Man",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Part",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Alarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Acustic",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Access_req",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"Blink"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: EthernetNodeAlarm
+  Id: g=3061cf8ffeb53edad850b73ab49d21e4
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "EthernetNodeAlarm",
+    "DataType": {
+     "IdType": 2,
+     "Id": "3061cf8ffeb53edad850b73ab49d21e4",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "DelayDiagnostic",
+      "DataType": {
+       "IdType": 2,
+       "Id": "54f193ad74840b6d842e8c7379a0693a",
+       "Namespace": 7
+      }
+     },{
+      "Name": "EthernetAlarmStatus",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "EthernetNodeStatus",
+      "DataType": {
+       "Id": 6
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"EthernetNodeAlarm"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: DB_MacXX300_SignalExchange_210
+  Id: g=f6dcc6fb713bd8c3a140406c74836b19
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "DB_MacXX300_SignalExchange_210",
+    "DataType": {
+     "IdType": 2,
+     "Id": "f6dcc6fb713bd8c3a140406c74836b19",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "Selection",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Status_OUT",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Command",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"DB_MacXX300_SignalExchange_210"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: OBJ_Motor_Type_400
+  Id: g=ef4bb6ded29449c24e1e93133053ee98
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "OBJ_Motor_Type_400",
+    "DataType": {
+     "IdType": 2,
+     "Id": "ef4bb6ded29449c24e1e93133053ee98",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "x_AlwaysOff",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Config_Edit",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Manual_Page_OK",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Aux_fp01",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Aux_fp02",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Aux_fp03",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Aux_fp04",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Aux_fp05",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Aux_fp06",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Aux_fp07",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Aux_fp08",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Aux_fp09",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Aux_fp10",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "i_Offset_RCP",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "f_Aux_Request_SPD",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Max_Limit_Out_Real",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Max_Limit_Out",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Max_Limit_In",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Fact_K",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Min_Limit_In_Real",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Max_Limit_In_Real",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_App00",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Ton_Start",
+      "DataType": {
+       "IdType": 2,
+       "Id": "54f193ad74840b6d842e8c7379a0693a",
+       "Namespace": 7
+      }
+     },{
+      "Name": "Toff_Stop",
+      "DataType": {
+       "IdType": 2,
+       "Id": "54f193ad74840b6d842e8c7379a0693a",
+       "Namespace": 7
+      }
+     },{
+      "Name": "Ton_Start_BK",
+      "DataType": {
+       "IdType": 2,
+       "Id": "54f193ad74840b6d842e8c7379a0693a",
+       "Namespace": 7
+      }
+     },{
+      "Name": "Toff_Stop_BK",
+      "DataType": {
+       "IdType": 2,
+       "Id": "54f193ad74840b6d842e8c7379a0693a",
+       "Namespace": 7
+      }
+     },{
+      "Name": "Ton_Warn_Max_I",
+      "DataType": {
+       "IdType": 2,
+       "Id": "54f193ad74840b6d842e8c7379a0693a",
+       "Namespace": 7
+      }
+     },{
+      "Name": "Ton_Warn_Max_Nm",
+      "DataType": {
+       "IdType": 2,
+       "Id": "54f193ad74840b6d842e8c7379a0693a",
+       "Namespace": 7
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"OBJ_Motor_Type_400"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: Trial
+  Id: g=4e35ed534926e138ffb1e16c3b31c1d2
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "Trial",
+    "DataType": {
+     "IdType": 2,
+     "Id": "4e35ed534926e138ffb1e16c3b31c1d2",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "ON",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OFF",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "TOGGLE",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "INT",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "DINT",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "REAL",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "REHABILITATE",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"Trial"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: 'AB:1734_27SLOT:O:0'
+  Id: g=074eb61f99519e8c6ea23fa65e70a868
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "AB:1734_27SLOT:O:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "074eb61f99519e8c6ea23fa65e70a868",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "Data",
+      "DataType": {
+       "Id": 2
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [27]
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"AB:1734_27SLOT:O:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: OBJ_Zone_Emergency
+  Id: g=19954d405d78ec14ecb0893a55ab5614
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "OBJ_Zone_Emergency",
+    "DataType": {
+     "IdType": 2,
+     "Id": "19954d405d78ec14ecb0893a55ab5614",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "x_Emergency_OK",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Reset",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"OBJ_Zone_Emergency"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: Sys_OBJ_HMI_PopUp
+  Id: g=ca366daf3f8b64d151c8e6859d239e18
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "Sys_OBJ_HMI_PopUp",
+    "DataType": {
+     "IdType": 2,
+     "Id": "ca366daf3f8b64d151c8e6859d239e18",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "i_Popup_Type",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "i_Popup_Version",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "i_Nr_Obj",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "d_Conf_Vis",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "i_Data_From_Device",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "d_CMD_From_HMI",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "i_Zone_Status",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "i_Req_Status",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "i_Real_Status",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "x_PB_Confirm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_PB_Save",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_PB_1",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_PB_2",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_PB_3",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_PB_4",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Bit_Value_00",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Bit_Value_01",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Bit_Value_02",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Bit_Value_03",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Bit_Value_04",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Bit_Value_05",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Bit_Value_06",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Bit_Value_07",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Bit_Value_08",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Bit_Value_09",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Bit_Value_10",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "b_Byte_Value_00",
+      "DataType": {
+       "Id": 3
+      }
+     },{
+      "Name": "b_Byte_Value_01",
+      "DataType": {
+       "Id": 3
+      }
+     },{
+      "Name": "b_Byte_Value_02",
+      "DataType": {
+       "Id": 3
+      }
+     },{
+      "Name": "b_Byte_Value_03",
+      "DataType": {
+       "Id": 3
+      }
+     },{
+      "Name": "b_Byte_Value_04",
+      "DataType": {
+       "Id": 3
+      }
+     },{
+      "Name": "b_Byte_Value_05",
+      "DataType": {
+       "Id": 3
+      }
+     },{
+      "Name": "b_Byte_Value_06",
+      "DataType": {
+       "Id": 3
+      }
+     },{
+      "Name": "b_Byte_Value_07",
+      "DataType": {
+       "Id": 3
+      }
+     },{
+      "Name": "i_Int_Value_00",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "i_Int_Value_01",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "i_Int_Value_02",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "i_Int_Value_03",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "i_Int_Value_04",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "i_Int_Value_05",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "i_Int_Value_06",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "i_Int_Value_07",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "d_SetPoint_Alarm_00",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "d_SetPoint_Alarm_01",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "d_SetPoint_Alarm_02",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "d_SetPoint_Alarm_03",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "d_SetPoint_Alarm_04",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "d_SetPoint_Alarm_05",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "d_Acc_Setpoint_00",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "d_Acc_Setpoint_01",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "d_Acc_Setpoint_02",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "d_Acc_Setpoint_03",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "d_Acc_Setpoint_04",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "d_Acc_Setpoint_05",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "f_Value_00",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Value_01",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Value_02",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Value_03",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Value_04",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Value_05",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Value_06",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Value_07",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Value_08",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "t_Value_00",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "t_Value_01",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "t_Value_02",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "t_Value_03",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "t_Value_04",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "t_Value_05",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "t_Value_10",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "t_Value_11",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "t_Value_12",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "t_Value_13",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "t_Value_14",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "t_Value_15",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "i_Speed_Cond",
+      "DataType": {
+       "Id": 3
+      }
+     },{
+      "Name": "Speed",
+      "DataType": {
+       "IdType": 2,
+       "Id": "befeb767faed29e69c20f455247e6ef9",
+       "Namespace": 7
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"Sys_OBJ_HMI_PopUp"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: ModulMotor_man
+  Id: g=07fc0489f2654f4ff012213b8e6a4bc9
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "ModulMotor_man",
+    "DataType": {
+     "IdType": 2,
+     "Id": "07fc0489f2654f4ff012213b8e6a4bc9",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "Sel",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Status",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Plc",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "SetPoint",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Man",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Auto",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OFF",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ON",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Alarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "CntAlm",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Vis",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Ena",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Man_Opening",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "TXT_id",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "PID",
+      "DataType": {
+       "IdType": 2,
+       "Id": "302090edfa4623983778ec138b69fa45",
+       "Namespace": 7
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"ModulMotor_man"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: OBJ_Motor_Type_500
+  Id: g=92af304e0513c2c52598b2c84d055d2d
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "OBJ_Motor_Type_500",
+    "DataType": {
+     "IdType": 2,
+     "Id": "92af304e0513c2c52598b2c84d055d2d",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "HMI",
+      "DataType": {
+       "IdType": 2,
+       "Id": "a4acbf13e149b973a1e900414fbda717",
+       "Namespace": 7
+      }
+     },{
+      "Name": "CFG",
+      "DataType": {
+       "IdType": 2,
+       "Id": "138f32e073aa681d7216db37b5a6153a",
+       "Namespace": 7
+      }
+     },{
+      "Name": "SUP",
+      "DataType": {
+       "IdType": 2,
+       "Id": "ef4bb6ded29449c24e1e93133053ee98",
+       "Namespace": 7
+      }
+     },{
+      "Name": "SPEED",
+      "DataType": {
+       "IdType": 2,
+       "Id": "855ad551657eafd096d312037bc48893",
+       "Namespace": 7
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"OBJ_Motor_Type_500"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: OBJ_Motor_Type
+  Id: g=16ec01da597d8f635e0edb81766df736
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "OBJ_Motor_Type",
+    "DataType": {
+     "IdType": 2,
+     "Id": "16ec01da597d8f635e0edb81766df736",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "IO",
+      "DataType": {
+       "IdType": 2,
+       "Id": "8b70480633649ffa0c9411d911b326a7",
+       "Namespace": 7
+      }
+     },{
+      "Name": "Data",
+      "DataType": {
+       "IdType": 2,
+       "Id": "92af304e0513c2c52598b2c84d055d2d",
+       "Namespace": 7
+      }
+     },{
+      "Name": "ox_Status_Manual",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ox_Status_Auto",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"OBJ_Motor_Type"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: 'AB:1734_OE4:I:0'
+  Id: g=406fe15d700f3ad94f784d7fbbba1cc3
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "AB:1734_OE4:I:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "406fe15d700f3ad94f784d7fbbba1cc3",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "Fault",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Ch0Status",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch0Fault",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch0Calibration",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch0LAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch0HAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch1Status",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch1Fault",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch1Calibration",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch1LAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch1HAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch2Status",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch2Fault",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch2Calibration",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch2LAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch2HAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch3Status",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch3Fault",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch3Calibration",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch3LAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ch3HAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"AB:1734_OE4:I:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: 'AB:PowerFlex525V_E_E39754B3:I:0'
+  Id: g=166ef6ee2c06ae0ac1afeb91d204f276
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "AB:PowerFlex525V_E_E39754B3:I:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "166ef6ee2c06ae0ac1afeb91d204f276",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "DriveStatus",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ready",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Active",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "CommandDir",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ActualDir",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Accelerating",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Decelerating",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Faulted",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "AtReference",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "CommFreqCnt",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "CommLogicCnt",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ParmsLocked",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "DigIn1Active",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "DigIn2Active",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "DigIn3Active",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "DigIn4Active",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OutputFreq",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "OutputCurrent",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "TorqueCurrent",
+      "DataType": {
+       "Id": 4
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"AB:PowerFlex525V_E_E39754B3:I:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: Scheduler_Linea
+  Id: g=b6af23dca7940758cd9650aa50d319c9
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "Scheduler_Linea",
+    "DataType": {
+     "IdType": 2,
+     "Id": "b6af23dca7940758cd9650aa50d319c9",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "Pointer",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Selected",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "CopyName",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Recipe_SELECT",
+      "DataType": {
+       "Id": 12
+      }
+     },{
+      "Name": "Recipe_ACT",
+      "DataType": {
+       "Id": 12
+      }
+     },{
+      "Name": "Stato",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "x_Recipe_Loaded",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Enable_StartCycle",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "t_DelayStartCycle",
+      "DataType": {
+       "IdType": 2,
+       "Id": "54f193ad74840b6d842e8c7379a0693a",
+       "Namespace": 7
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [3]
+     },{
+      "Name": "x_Start_Cycle",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "DONE",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Appo",
+      "DataType": {
+       "Id": 6
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"Scheduler_Linea"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: MESSAGE
+  Id: g=34fff303921221f10bbd66aa5adebce0
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "MESSAGE",
+    "DataType": {
+     "IdType": 2,
+     "Id": "34fff303921221f10bbd66aa5adebce0",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "Flags",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "EW",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ER",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "DN",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ST",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "EN",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "TO",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "EN_CC",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ERR",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "EXERR",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "ERR_SRC",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "DN_LEN",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "REQ_LEN",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "DestinationLink",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "DestinationNode",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "SourceLink",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Class",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Attribute",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Instance",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "LocalIndex",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Channel",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Rack",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Group",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Slot",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Path",
+      "DataType": {
+       "Id": 12
+      }
+     },{
+      "Name": "RemoteIndex",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "RemoteElement",
+      "DataType": {
+       "Id": 12
+      }
+     },{
+      "Name": "UnconnectedTimeout",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "ConnectionRate",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "TimeoutMultiplier",
+      "DataType": {
+       "Id": 2
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"MESSAGE"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: 'AB:1734_OE4:O:0'
+  Id: g=c128c58670c618cf480aa27be07f61b4
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "AB:1734_OE4:O:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "c128c58670c618cf480aa27be07f61b4",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "Ch0Data",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch1Data",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch2Data",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch3Data",
+      "DataType": {
+       "Id": 4
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"AB:1734_OE4:O:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: Recipe
+  Id: g=bc1e37ebe685d6a3ad0d2a308e8a797e
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "Recipe",
+    "DataType": {
+     "IdType": 2,
+     "Id": "bc1e37ebe685d6a3ad0d2a308e8a797e",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "Name",
+      "DataType": {
+       "Id": 12
+      }
+     },{
+      "Name": "Step",
+      "DataType": {
+       "IdType": 2,
+       "Id": "8e66563a0463fc36889206c7f5a9312c",
+       "Namespace": 7
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [11]
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"Recipe"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: DB_MacXX300_SignalExchange_100
+  Id: g=85c41af9bb7220929ae07da5bbb797d3
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "DB_MacXX300_SignalExchange_100",
+    "DataType": {
+     "IdType": 2,
+     "Id": "85c41af9bb7220929ae07da5bbb797d3",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "C01",
+      "DataType": {
+       "IdType": 2,
+       "Id": "00076a91de26fc404722143858fdd25f",
+       "Namespace": 7
+      }
+     },{
+      "Name": "C02",
+      "DataType": {
+       "IdType": 2,
+       "Id": "00076a91de26fc404722143858fdd25f",
+       "Namespace": 7
+      }
+     },{
+      "Name": "C03",
+      "DataType": {
+       "IdType": 2,
+       "Id": "00076a91de26fc404722143858fdd25f",
+       "Namespace": 7
+      }
+     },{
+      "Name": "C04",
+      "DataType": {
+       "IdType": 2,
+       "Id": "00076a91de26fc404722143858fdd25f",
+       "Namespace": 7
+      }
+     },{
+      "Name": "C05",
+      "DataType": {
+       "IdType": 2,
+       "Id": "00076a91de26fc404722143858fdd25f",
+       "Namespace": 7
+      }
+     },{
+      "Name": "C06",
+      "DataType": {
+       "IdType": 2,
+       "Id": "00076a91de26fc404722143858fdd25f",
+       "Namespace": 7
+      }
+     },{
+      "Name": "C07",
+      "DataType": {
+       "IdType": 2,
+       "Id": "00076a91de26fc404722143858fdd25f",
+       "Namespace": 7
+      }
+     },{
+      "Name": "C08",
+      "DataType": {
+       "IdType": 2,
+       "Id": "00076a91de26fc404722143858fdd25f",
+       "Namespace": 7
+      }
+     },{
+      "Name": "C09",
+      "DataType": {
+       "IdType": 2,
+       "Id": "00076a91de26fc404722143858fdd25f",
+       "Namespace": 7
+      }
+     },{
+      "Name": "C10",
+      "DataType": {
+       "IdType": 2,
+       "Id": "00076a91de26fc404722143858fdd25f",
+       "Namespace": 7
+      }
+     },{
+      "Name": "C11",
+      "DataType": {
+       "IdType": 2,
+       "Id": "00076a91de26fc404722143858fdd25f",
+       "Namespace": 7
+      }
+     },{
+      "Name": "C12",
+      "DataType": {
+       "IdType": 2,
+       "Id": "00076a91de26fc404722143858fdd25f",
+       "Namespace": 7
+      }
+     },{
+      "Name": "C13",
+      "DataType": {
+       "IdType": 2,
+       "Id": "00076a91de26fc404722143858fdd25f",
+       "Namespace": 7
+      }
+     },{
+      "Name": "C14",
+      "DataType": {
+       "IdType": 2,
+       "Id": "00076a91de26fc404722143858fdd25f",
+       "Namespace": 7
+      }
+     },{
+      "Name": "C15",
+      "DataType": {
+       "IdType": 2,
+       "Id": "00076a91de26fc404722143858fdd25f",
+       "Namespace": 7
+      }
+     },{
+      "Name": "C16",
+      "DataType": {
+       "IdType": 2,
+       "Id": "00076a91de26fc404722143858fdd25f",
+       "Namespace": 7
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"DB_MacXX300_SignalExchange_100"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: OBJ_Motor_Type_300
+  Id: g=138f32e073aa681d7216db37b5a6153a
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "OBJ_Motor_Type_300",
+    "DataType": {
+     "IdType": 2,
+     "Id": "138f32e073aa681d7216db37b5a6153a",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "i_HMI_Nr_Data_Display",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "i_Zone_Status",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "i_Zone_Emergency",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "i_Seq_Vis_Zone",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "i_Seq_Start",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "i_Nr_HMI",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "i_Pag_HMI_for_Manual",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "x_Both_Directions",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Motor_With_VFD",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Application_Conveyors",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Positioner_FC",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_Mngr_Speed",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "i_SPD_Req_HZ_or_Metric",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "f_Min_Value_IN_For_Proportion",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Max_Value_IN_For_Proportion",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Min_Value_OUT_Settable",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Max_Value_OUT_Settable",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Min_Value_that_Settable",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Max_Value_that_Settable",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Current_Max_VFD",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_Torque_Max_VFD",
+      "DataType": {
+       "Id": 10
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"OBJ_Motor_Type_300"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: 'AB:1734_OE4:C:0'
+  Id: g=adfee5bfa77374ee317d4d7f7bdf5310
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "AB:1734_OE4:C:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "adfee5bfa77374ee317d4d7f7bdf5310",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "Ch0FaultValue",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch0ProgValue",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch0LowEngineering",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch0HighEngineering",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch0LowLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch0HighLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch0RangeType",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch0FaultMode",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch0ProgMode",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch0LimitAlarmLatch",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch0AlarmDisable",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch1FaultValue",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch1ProgValue",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch1LowEngineering",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch1HighEngineering",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch1LowLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch1HighLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch1RangeType",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch1FaultMode",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch1ProgMode",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch1LimitAlarmLatch",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch1AlarmDisable",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch2FaultValue",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch2ProgValue",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch2LowEngineering",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch2HighEngineering",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch2LowLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch2HighLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch2RangeType",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch2FaultMode",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch2ProgMode",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch2LimitAlarmLatch",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch2AlarmDisable",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch3FaultValue",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch3ProgValue",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch3LowEngineering",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch3HighEngineering",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch3LowLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch3HighLimit",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ch3RangeType",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch3FaultMode",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch3ProgMode",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch3LimitAlarmLatch",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "Ch3AlarmDisable",
+      "DataType": {
+       "Id": 2
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"AB:1734_OE4:C:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: DB_MacXX300_SignalExchange_400
+  Id: g=b313a884128be38d708adb22e55c3d58
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "DB_MacXX300_SignalExchange_400",
+    "DataType": {
+     "IdType": 2,
+     "Id": "b313a884128be38d708adb22e55c3d58",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "AO01",
+      "DataType": {
+       "IdType": 2,
+       "Id": "6f0cf1fbf6829709a4a8d05bf93533f5",
+       "Namespace": 7
+      }
+     },{
+      "Name": "AO02",
+      "DataType": {
+       "IdType": 2,
+       "Id": "6f0cf1fbf6829709a4a8d05bf93533f5",
+       "Namespace": 7
+      }
+     },{
+      "Name": "AO03",
+      "DataType": {
+       "IdType": 2,
+       "Id": "6f0cf1fbf6829709a4a8d05bf93533f5",
+       "Namespace": 7
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"DB_MacXX300_SignalExchange_400"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: Producer_Consumer_EX
+  Id: g=1820d8000e811ad8ea83c8c8473d5e9d
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "Producer_Consumer_EX",
+    "DataType": {
+     "IdType": 2,
+     "Id": "1820d8000e811ad8ea83c8c8473d5e9d",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "Di_WatchDog",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "x_C01",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_C02",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_C03",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_C04",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_C05",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_C06",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_C07",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_C08",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_C09",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_C10",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_C11",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_C12",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_C13",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_C14",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_C15",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "x_C16",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "f_AC01",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_AC02",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "f_AC03",
+      "DataType": {
+       "Id": 10
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"Producer_Consumer_EX"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: TIMER
+  Id: g=54f193ad74840b6d842e8c7379a0693a
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "TIMER",
+    "DataType": {
+     "IdType": 2,
+     "Id": "54f193ad74840b6d842e8c7379a0693a",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "PRE",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "ACC",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "EN",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "TT",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "DN",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"TIMER"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: PID
+  Id: g=302090edfa4623983778ec138b69fa45
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "PID",
+    "DataType": {
+     "IdType": 2,
+     "Id": "302090edfa4623983778ec138b69fa45",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "CTL",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "EN",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "CT",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "CL",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "PVT",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "DOE",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "SWM",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "CA",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "MO",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "PE",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "NDF",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "NOBC",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "NOZC",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "INI",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "SPOR",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OLL",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OLH",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "EWD",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "DVNA",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "DVPA",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "PVLA",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "PVHA",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "SP",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "KP",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "KI",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "KD",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "BIAS",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "MAXS",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "MINS",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "DB",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "SO",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "MAXO",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "MINO",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "UPD",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "PV",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "ERR",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "OUT",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "PVH",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "PVL",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "DVP",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "DVN",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "PVDB",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "DVDB",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "MAXI",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "MINI",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "TIE",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "MAXCV",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "MINCV",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "MINTIE",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "MAXTIE",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "DATA",
+      "DataType": {
+       "Id": 10
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [17]
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"PID"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding

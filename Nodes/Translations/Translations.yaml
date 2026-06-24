@@ -1,0 +1,48 @@
+Name: Translations
+Type: TranslationsCategoryFolder
+Children:
+- Name: LocalizationDictionary1
+  Type: LocalizationDictionary
+  DataType: String
+  ValueRank: OneOrMoreDimensions
+  ArrayDimensions: [0,0]
+  Value: 
+   {
+    "Type": 12,
+    "Dimensions": [33,2],
+    "Body": [
+     "","en-US",
+     "Timestamp","Timestamp",
+     "TimedShelve","Timed Shelve",
+     "Acknowledge","Acknowledge",
+     "Acknowledge All","Acknowledge All",
+     "Active","Active",
+     "Confirm","Confirm",
+     "OneShotShelve","One-Shot Shelve",
+     "Confirm All","Confirm All",
+     "Name","Name",
+     "SourceName","Source Variable",
+     "Message","Message",
+     "Acked","Acked",
+     "Confirmed","Confirmed",
+     "Severity","Severity",
+     "ImportExportModelVariablesStartingNodeDescription","Node containing variables for csv generation with full name and path to be used to import into models",
+     "SigningWorkflowSecondLoginFailed","Login failed for second user",
+     "RequestConfirmOperation","Request confirm operation for changing {0} from {1} to {2}",
+     "RequestDoubleSignOperation","Request double sign operation for changing {0} from {1} to {2}",
+     "Ok","Ok",
+     "SigningWorkflowFirstLoginFailed","Login failed for first user",
+     "Cancel","Cancel",
+     "Note:","Note:",
+     "Password:","Password:",
+     "SigningWorkflowFirstLoginUnauthorized","First user is not authorized",
+     "User:","User:",
+     "SigningWorkflowSecondLoginUnauthorized","Second user is not authorized",
+     "SecondPassword:","Second Password:",
+     "SecondUser:","Second User:",
+     "SecondNote:","Second Note:",
+     "SigningWorkflowSecondUserMustBeDifferentFromFirstUser","Second user must be different from first user",
+     "AnotherUserIsSigningThisVariable","Another user is signing this variable",
+     "RequestSignOperation","Request sign operation for changing {0} from {1} to {2}"
+    ]
+   }

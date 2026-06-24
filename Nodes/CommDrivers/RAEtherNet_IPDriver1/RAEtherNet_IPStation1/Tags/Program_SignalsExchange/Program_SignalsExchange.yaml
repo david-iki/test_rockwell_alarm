@@ -1,0 +1,43 @@
+Name: 'Program:SignalsExchange'
+Type: FolderType
+Children:
+- Name: Ext_WTD_IN
+  Type: RAEtherNetIPTag
+  DataType: Int32
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:SignalsExchange.Ext_WTD_IN"
+- Name: Ext_WTD_out
+  Type: RAEtherNetIPTag
+  DataType: Int32
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:SignalsExchange.Ext_WTD_out"
+- Name: f_App
+  Type: RAEtherNetIPTag
+  DataType: Int32
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:SignalsExchange.f_App"
+- Name: f_AppNotUsed
+  Type: RAEtherNetIPTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:SignalsExchange.f_AppNotUsed"
+- Name: x_AppNotUsed
+  Type: RAEtherNetIPTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:SignalsExchange.x_AppNotUsed"
